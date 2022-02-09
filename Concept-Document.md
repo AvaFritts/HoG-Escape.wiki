@@ -12,7 +12,7 @@
 ***
 
 # 1: Game Overview
-+ **Title:** H.O.G Ashes
++ **Title:** Heart of Gold: Ashes
 + **Platform:** PC
 + **Rating:** E10+ (ESRB)
 + **Target Market:** Puzzle game Market, age ranging from 10 to 16
@@ -46,7 +46,7 @@ The key to the exit is always the last item you receive. The only way to get the
 + Pliers and/or scissors
 + Keys. there is usually more than one locked area in these games.
 + A paper note that is the key to another puzzle: sometimes this note will be in multiple pieces.
-Tokens that are required for another puzzle: this is usually one of the last puzzles in the game.
++ Tokens that are required for another puzzle: this is usually one of the last puzzles in the game.
 
 ***
 
