@@ -15,7 +15,7 @@
 + **Title:** Heart of Gold: Ashes
 + **Platform:** PC
 + **Rating:** E10+ (ESRB)
-+ **Target Market:** Puzzle game Market, age ranging from 10 to 16
++ **Target Market:** Puzzle game Market, age ranging from 10 to 25.
 
 ## High Concept
 Ashes is an escape the room puzzle game showing the day that changed the Brighton family forever. Players must analyze details in the bedroom to find clues and solve a series of puzzles to escape the house.
