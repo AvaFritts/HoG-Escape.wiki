@@ -57,5 +57,7 @@ Heart of Gold: Ashes is a spin-off of the Heart of Gold series. The main world a
 The game takes place in the Brighton family house early in the morning. The older brother has woken up to the smell of smoke and that his door is seemingly locked shut.
 The main game will be a four walled bedroom, and could potentially expand to include the hallway, living room, and kitchen.
 
+[[https://github.com/AvaFritts/HoG-Escape/blob/150925402f166b04420ba36e834776ca7a84ea6e/Images/20220210_223747.jpg]]
+
 ## Player’s Role
 The player will take on the role of Mason Brighton, the oldest son of the family as he tries to escape his burning house. The way you exit the house determines the ending.
