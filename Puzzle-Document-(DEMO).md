@@ -3,6 +3,7 @@
 2. [Mid-Game](#Mid-Game)
    1. [The Wire-Cutters](#The-Wire-Cutters)
 3. [Late-Game](#Late-Game)
+4. [Misc. Ideas](#Cutting-room-Floor)
 
 ***
  
@@ -66,7 +67,7 @@ There are only a few more puzzles left to do!
 
 ***
 
-##Cutting room Floor
+## Cutting room Floor
 Here are all the puzzles I want to use, but either do not have a place for them yet or never found a place for them:
 * A symbol puzzle involving the pushpins on the corkboard
 * An order puzzle involving the clothes either in his closet or an unlocked drawer in the dresser.
