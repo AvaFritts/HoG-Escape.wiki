@@ -13,14 +13,16 @@ What can be done without any extra tools includes:
 * Under the bed is a locked box Mason can pick up. This will be important later.
 * The trashcan by the exit door (if included) will contain a poem hinting at the two endings. It says:
    * > "A victim of courage and a hero of fear, one fled through the cottage: the other, the rear."
-* On the nightstand next to the bed is a picture of Mason's family. 
+* On the nightstand next to the bed is a picture of Mason's family. Pay attention to their colors/shirt patterns, as the height of each family member is the solution to a lever puzzle keeping the middle drawer on the dresser locked. Solving this puzzle will get you access to a silver key and **INSERT ITEM NAME HERE**
 
 ***
 
 ## Mid-Game
 
-
-Finally opening the locked box, you are rewarded with a pair of __wire cutters__.
+* A silver key is needed to open the top drawer in the list, which will get you a magnifying glass and a (non-pick-up) math equation. Strangely, the equation = a window?
+* The math equation will either be added to or multiplied by the date on the calendar in order to get the window code.
+* The magnifying glass will be used to look through the window in order to find a code. The code is used to open the locked box inside your inventory.
+ * Finally opening the locked box, you are rewarded with a pair of __wire cutters__.
 
 ### The Wire-Cutters
 It might seem weird that I am dedicating an entire section to the wire-cutters, but it will all make sense in a minute. At this point in time, it is possible to __**reach one of the game's endings**__.
