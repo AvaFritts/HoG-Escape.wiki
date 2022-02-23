@@ -69,9 +69,20 @@ There are only a few more puzzles left to do!
 ***
 
 ## Short version
-The items are as follows:
+The items are as follows: (C = Only used in Courage Ending)
 * Locked Box
+* Poem Piece (x4)
+  * Piece 1 & 2 = no items needed
+  * Locked box + code --> Piece 3
+  * Wire Cutters (C) --> Piece 4
 * Silver Key
+* Crowbar (C) <-- Silver Key
+* Magnifying Glass
+* Wire Cutters <-- Locked Box + Code
+* Finished Poem (C) <-- (Poem Piece x4)
+* Gem (C)
+* Wire Frame <-- Wire Cutters (C)
+* Necklace (C) = (Gem + Wire Frame)
 
 ***
 
