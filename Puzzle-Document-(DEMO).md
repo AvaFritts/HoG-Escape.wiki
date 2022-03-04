@@ -1,4 +1,5 @@
 # TABLE OF CONTENTS
+1. [Tutorial](#Tutorial)
 1. [Early Game](#Early-Game)
 2. [Mid-Game](#Mid-Game)
    1. [The Wire-Cutters](#The-Wire-Cutters)
