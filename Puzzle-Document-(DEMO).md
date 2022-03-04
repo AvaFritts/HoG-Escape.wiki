@@ -8,6 +8,16 @@
 
 ***
  
+## Tutorial
+* This one is really easy compared to the rest of the game.
+1. Pick up the key in front of you.
+2. Unlock the box next to where you got the key. Inside is a note that says "The necklace" and a wire. take the Wire.
+3. Look right: There is a tree. Click it to find a numeric code on the back.
+4. Either click the box in the distance or exit out and look right again to put the code into the drawer.
+5. Opening the drawer, you find a gem and a paper that says "not all keys open doors". Take the gem.
+6. Look right. There is a box that accepts a wire and a gem. Put both in. You will get a necklace. Take it.
+7. Use the necklace to unlock the door.
+
 ## Early Game
  *Escape games are pretty unusual, as they follow a loosely linear sort of structure. At first, the player is able to solve a handful of puzzles in the order they prefer. Any puzzle solved gives an item or clue to solve another puzzle. However, as time goes on, the number of puzzles you can solve lowers until it is almost a linear series of events.*
 
