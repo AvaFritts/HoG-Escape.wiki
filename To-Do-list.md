@@ -4,11 +4,12 @@
 * [Puzzle](#Puzzle)
 * [Gameplay](#Gameplay)
 * [Design](#Design)
+* [Bugs](#Known-Bugs)
 
 ***
 
 ## UI
-- [ ] Make the Inventory system
+- [X] Make the Inventory system
   - [X] Have each Item go to the canvas
   - [X] Script the canvas
   - ~~[ ] Allow inventory reworking~~
@@ -49,14 +50,26 @@
 ***
 
 ## Design
-- [ ] DRAW EVERYTHING
+- [X] DRAW EVERYTHING
   - [X] Draw 16 lever icons
   - [X] Draw 10 number icons (Puzzle buttons)
   - [X] Draw 16-25 sprites for the poster puzzle (really the majority of this one is exporting them all).
-    - [ ] Draw However many more "special numbers" for the tree and gem puzzle
-  - [ ] Draw the costume for the last puzzle. (Removing the collectible wire).
+    - [X] Draw However many more "special numbers" for the tree and gem puzzle
+  - [X] ~~Draw the costume for the last puzzle. (Removing the collectible wire).~~ Replaced with 3d shoes
   - [X] Draw 4 or five posters and their push-pins.
-  - [ ] Draw the item sprites
-    - [ ] Draw the crowbar
+  - [X] Draw the item sprites
+    - [X] Draw the crowbar
     - [X] draw the Letter
     - [X] Draw the Wire Cutters
+
+***
+
+## Known Bugs
+- [ ] Courage ending only says "Ending: "
+- [ ] Final puzzle does not show if the player has won or not. :(
+  - however, the puzzle does work as intended.
+- [ ] Exit button does remove player from the game... it only freezes the game. The player has to refresh to truly restart the game.
+- [ ] Certain items have janky hitboxes (the tutorial boxes, the necklace, etc).
+- [ ] Lighting!!
+  - [ ] the lighting is back to normal :[
+  - [ ] tutorial lighting is all weird now. Need to deactivate them properly.
