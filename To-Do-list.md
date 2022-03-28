@@ -22,15 +22,16 @@
 ## Puzzle
 
 - [X] Make the puzzle prefab(?) & script
-- [X] make the "lock" script for the doors? (Or change a script so that unlocking an attached item unlocks the door).
+- [X] Make the "lock" script for the doors? (Or change a script so that unlocking an attached item unlocks the door).
 - [X] Make some sort of feedback to show when you have the puzzle correct.
+- [ ] Create some sort of hint for the final puzzle (NOTE: It is probably best that puzzle gets moved to the **END OF THE COURAGE ROUTE** in the final game).
 
 ***
 
 ## Gameplay 
 (SEE THE LAYOUT DOCUMENT)
 - [X] Finish Wall *Courage*
-  - [X] add the furniture
+  - [X] Add the furniture
   - [X] Add the Door
     - [X] Add the Door's lock
   - [X] Add the puzzles 
@@ -61,19 +62,20 @@
 
   - [X] Draw the item sprites
     - [X] Draw the crowbar
-    - [X] draw the Letter
+    - [X] Draw the Letter
     - [X] Draw the Wire Cutters
 
 ***
 
 ## Known Bugs
-- [ ] Courage ending only says "Ending: " (Yes that space at the end is on purpose. My current guess is that the build's GUI is acting weird.)
+- [?] Courage ending only says "Ending: " (Yes that space at the end is on purpose. My current guess is that the build's GUI is acting weird.)
 - [X] Final puzzle does not show if the player has won or not. :(
   - however, the puzzle does work as intended.
 
-- [ ] Exit button does not remove player from the game... it only _freezes the game._ The player has to refresh to truly restart the game.
+- [X] Exit button does not remove player from the game... it only _freezes the game._ The player has to refresh to truly restart the game.
 - [X] Certain items have janky hitboxes (the tutorial boxes, the necklace, etc.)
+- [X] Courage Door still accepts a key to leave it.
 
 - [ ] Lighting!!
-  - [ ] the lighting is back to normal :[
-  - [X] tutorial lighting is all weird now. Need to deactivate them properly.
+  - [ ] The lighting is back to normal :[
+  - [X] Tutorial lighting is all weird now. Need to deactivate them properly.
