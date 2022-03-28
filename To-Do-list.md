@@ -15,6 +15,8 @@
   - ~~[ ] Allow inventory reworking~~
   - ~~[ ] Allow the use of items on other inventory items to get new items~~
 - [ ] Create a working settings screen
+  - [ ] Add a walkthrough link
+  - [ ] Add a timed mode, and **make sure IT IS DOABLE**
 - [ ] Allow for buttons to start and stop the game.
 
 ***
@@ -70,11 +72,13 @@
 ## Known Bugs
 - [?] Courage ending only says "Ending: " (Yes that space at the end is on purpose. My current guess is that the build's GUI is acting weird.)
 - [X] Final puzzle does not show if the player has won or not. :(
-  - however, the puzzle does work as intended.
+  - However, the puzzle does work as intended.
 
 - [X] Exit button does not remove player from the game... it only _freezes the game._ The player has to refresh to truly restart the game.
 - [X] Certain items have janky hitboxes (the tutorial boxes, the necklace, etc.)
+
 - [X] Courage Door still accepts a key to leave it.
+- [X] Because the selected item is dealt with via tags, and the tags never reset careful players can unlock both endings in one playthrough.
 
 - [ ] Lighting!!
   - [ ] The lighting is back to normal :[
