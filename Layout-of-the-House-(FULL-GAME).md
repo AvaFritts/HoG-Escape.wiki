@@ -1,11 +1,13 @@
 # Table of Contents
 1. [Notes on item layout](#Notice)
-1. [The Bedroom](#The-Bedroom)
-   1. [Easy Ending](#ENDING:-FEAR)
-2. [The Hallway](#The-Hallway)
-3. [The Living Room](#The-Living-Room)
-   1. [Normal Ending](#ENDING:-COURAGE)
-4. [The Kitchen](#The-Kitchen)
+2. [The Bedroom](#The-Bedroom)
+1. [Easy Ending](#ENDING:-FEAR)
+   1. [The Backyard](#The-Backyard)
+   2. [The Forest](#The-Forest)
+1. [Normal Ending](#ENDING:-COURAGE)
+   2. [The Hallway](#The-Hallway)
+   3. [The Living Room](#The-Living-Room)
+   4. [The Kitchen](#The-Kitchen)
 
 ***
 
@@ -30,12 +32,36 @@ This is the starting room. It is arguably one of the smaller rooms.
 * On one side of the room, a **window sits locked** by some wires.
   * Outside the window might be a backup generator that the player needs to activate to use certain electronics in the house.
 
-### ENDING: FEAR
+## ENDING: FEAR
 There are two cannon endings to this game. If the player decides to escape out the window, the Fear ending will happen. This ending is technically easier than the other ending as the player never needs to leave the bedroom. In the timed version, this ending will either be locked or have its own category.
+
+### The Backyard
+
+**Items of note:**
+* There is a Storage chest off to the side.
+* Would a flower garden work?
+* I want either Gnomes or statues that need to be put into the correct spot.
+* A swing or playhouse will be nice.
+* First instance of Puzzle Trees.
 
 ***
 
-## The Hallway
+### The Forest
+
+* Multiple puzzle trees
+* Signs could be a good puzzle.
+* This one might need to figure out how to do a "chain zoom out"
+* An item stuck in a hole in the ground.
+* The current Idea for the end of this level is to get a generator running... but Idk.
+
+***
+
+## ENDING: COURAGE
+Leaving through the front door, the longer of the two routes, leaves to the courage ending. In the timed mode, this will either be the only potential ending or have its own category.
+
+***
+
+### The Hallway
 
 This hallway leads to the bedrooms of each family member as well as the rest of the house. The parent's room is inaccessible due to blockage, and there is currently no need to access Hayes' bedroom. While being the thinnest room, it is also the longest.
 
@@ -44,7 +70,7 @@ This hallway leads to the bedrooms of each family member as well as the rest of 
 
 ***
 
-## The Living Room
+### The Living Room
 
 The state of the living room has already been determined by the HOG Flames text adventure. There is a lot Of puzzles that could happen in here, but it is hard to think of specifics.
 
@@ -52,14 +78,12 @@ The state of the living room has already been determined by the HOG Flames text 
 * There is a **telephone on a table** here. The main goal would be to call the fire department.
 * By now, the **TV** that was displaying the TV show Time Brothers is distorted.
 * There is a **toy chest** with miscellaneous toys in there. Maybe even a key for a cupboard.
-* In front of the TV, on a rug, are **two Time Brothers action figures and a slew of block toys**. 
-
-### ENDING: COURAGE
-Leaving through the front door, the longer of the two routes, leaves to the courage ending. In the timed mode, this will either be the only potential ending or have its own category.
+* In front of the TV, on a rug, are **two Time Brothers action figures and a slew of block toys**.
+* There will be a couch.
 
 ***
 
-## The Kitchen
+### The Kitchen
 The fire is the worst in this "room", leaving a lot of items unusable. It does not help that there was an "explosion" that destroyed a lot of the items here.
 * A potential gimmick would be to time how long you could stay in here without some form of mask, but gimmicks are not always a good thing.
    * If the gimmick is chosen, maybe the player would be forced back into the living room when the timer is up.
